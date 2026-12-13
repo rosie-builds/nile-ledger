@@ -36,13 +36,38 @@ Offline desktop bookkeeping. Starts in Arabic with a blank working book. The fic
 
 ## Screenshots from the running app
 
-| Screenshot | What it shows |
-|---|---|
-| [Arabic dashboard](docs/screenshots/01-dashboard-ar.png) | Separate demo book, four actual charts |
-| [Issued invoice](docs/screenshots/02-invoice-ar.png) | Client, line items, correct invoice amounts and export buttons |
-| [Cash and invoices in the journal](docs/screenshots/03-journal-ar.png) | Sort and filter controls, postings and totals |
-| [Excel mapping and review](docs/screenshots/04-excel-mapping-ar.png) | Selected worksheet, field mapping and validated records |
-| [English dashboard after Excel import](docs/screenshots/05-dashboard-after-en.png) | Posted chart values and English interface |
-| [Settings](docs/screenshots/06-settings-en.png) | Company identity, currency, tax, numbering and backup/restore |
-| [Arabic PDF preview](docs/screenshots/07-pdf-ar.png) · [Arabic PDF](docs/screenshots/invoice-ar.pdf) | Rasterized from the exported invoice, not a mockup |
-| [English PDF preview](docs/screenshots/07-pdf-en.png) · [English PDF](docs/screenshots/invoice-en.pdf) | Same invoice with English headings |
+### Overview and bookkeeping
+
+![Arabic dashboard with the demo book and financial charts](screenshots/01-dashboard-ar.png)
+
+*Arabic dashboard with the demo book and financial charts.*
+
+![Invoice detail with line items and totals](screenshots/02-invoice-ar.png)
+
+*Issued invoice with line items, totals and export controls.*
+
+![Journal entries and filters](screenshots/03-journal-ar.png)
+
+*Journal view with entries, filters and totals.*
+
+### Data exchange and settings
+
+![Excel import mapping and validation](screenshots/04-excel-mapping-ar.png)
+
+*Excel import mapping and validation preview.*
+
+![English dashboard after importing data](screenshots/05-dashboard-after-en.png)
+
+*English dashboard after the sample import.*
+
+![Company settings and backup controls](screenshots/06-settings-en.png)
+
+*Company identity, currency, tax, numbering and backup/restore settings.*
+
+### Invoice PDF
+
+![Arabic invoice PDF preview](screenshots/07-pdf-ar.png)
+
+*Arabic invoice PDF exported from the app.*
+
+[English invoice PDF](docs/screenshots/invoice-en.pdf)
